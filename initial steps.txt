@@ -1,0 +1,15 @@
+# In PowerShell
+mkdir ITTroubleshooter
+cd ITTroubleshooter
+
+# Create & activate venv
+py -3 -m venv .venv
+. .\.venv\Scripts\Activate.ps1
+
+# Install deps
+pip install PyQt6 pyinstaller
+
+
+%USERPROFILE%\.it_troubleshooter\
+  data\scripts.json
+  logs\*.log
